@@ -1,0 +1,100 @@
+
+> pope-portfolio@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.18
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.100.49:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 1855ms (1388 modules)
+ GET / 200 in 1795ms
+ ✓ Compiled in 1151ms (1404 modules)
+ GET / 200 in 175ms
+ ✓ Compiled /_not-found in 451ms (1395 modules)
+ GET /YOUR-PHOTO-URL-HERE 404 in 742ms
+ ⨯ Error: Cannot find module './9.js'
+Require stack:
+- D:\AI Development project\My portfolio\.next\server\webpack-runtime.js
+- D:\AI Development project\My portfolio\.next\server\app\_not-found\page.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\require.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\load-components.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\utils.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\swc\options.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\swc\index.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\analysis\parse-module.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\router-server.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (D:\AI Development project\My portfolio\.next\server\app\page.js:2:126882)
+    at Object.<anonymous> (D:\AI Development project\My portfolio\.next\server\app\page.js:2:126925) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 728ms (1742 modules)
+ ⨯ Error: Cannot find module './9.js'
+Require stack:
+- D:\AI Development project\My portfolio\.next\server\webpack-runtime.js
+- D:\AI Development project\My portfolio\.next\server\pages\_document.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\require.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\load-components.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\utils.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\swc\options.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\swc\index.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\analysis\parse-module.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\router-server.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (D:\AI Development project\My portfolio\.next\server\app\page.js:2:126882)
+    at Object.<anonymous> (D:\AI Development project\My portfolio\.next\server\app\page.js:2:126925) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/'
+}
+ GET / 500 in 1481ms
+ GET / 500 in 1001ms
+ ⨯ Error: Cannot find module './9.js'
+Require stack:
+- D:\AI Development project\My portfolio\.next\server\webpack-runtime.js
+- D:\AI Development project\My portfolio\.next\server\pages\_document.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\require.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\load-components.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\utils.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\swc\options.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\swc\index.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\analysis\parse-module.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\router-server.js
+- D:\AI Development project\My portfolio\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (D:\AI Development project\My portfolio\.next\server\app\page.js:2:126882)
+    at Object.<anonymous> (D:\AI Development project\My portfolio\.next\server\app\page.js:2:126925) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/'
+}
+ GET / 500 in 265ms
+node:events:487
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: ENOENT: no such file or directory, open 'D:\AI Development project\My portfolio\.next\trace'
+Emitted 'error' event on WriteStream instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\AI Development project\\My portfolio\\.next\\trace'
+}
+
+Node.js v24.15.0
+
+D:\AI Development project\My portfolio>
